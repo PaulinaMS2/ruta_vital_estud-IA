@@ -10,6 +10,8 @@ const dosDecimales = new Intl.NumberFormat("es-CO", { minimumFractionDigits: 2, 
 export const fmtMin = (x: number) => `${unDecimal.format(x)} min`;
 export const fmtNum1 = (x: number) => unDecimal.format(x);
 export const fmtNum2 = (x: number) => dosDecimales.format(x);
+/** Hasta un decimal, sin ceros sobrantes: 2,04 -> "2"; 2,15 -> "2,2". */
+export const fmtNumCorto = (x: number) => hastaUnDecimal.format(x);
 export const fmtKm = (x: number) => `${hastaUnDecimal.format(x)} km`;
 export const fmtPesos = (x: number) => pesos.format(x);
 export const fmtPesosCortos = (x: number) => pesosCortos.format(x);

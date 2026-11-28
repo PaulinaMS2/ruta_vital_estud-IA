@@ -336,3 +336,46 @@ tbody th { font-weight: 400; }
 .cifras dt, .cifras dd { padding: 0.6rem 0.9rem; border-bottom: 1px solid var(--linea); }
 .cifras dd { margin: 0; text-align: right; }
 .cifras > div:last-child > * { border-bottom: 0; }
+
+/* apoyo para el pitch */
+.texto-ancho { max-width: none; }
+.cifra-grande { display: flex; flex-direction: column; gap: 0.2rem; }
+.cifra-valor { font-size: 2.8rem; font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; color: var(--tinta); }
+.cifra-texto { color: var(--tinta-2); max-width: 34ch; }
+.cifras-pitch { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem;
+                border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); padding-block: 1.1rem; }
+@media (max-width: 600px) { .cifras-pitch { grid-template-columns: 1fr; } .cifra-valor { font-size: 2.3rem; } }
+
+.etiqueta { font-size: 0.75rem; font-weight: 600; color: var(--tinta-2); border: 1px solid var(--linea-fuerte);
+            border-radius: 3px; padding: 0 0.35rem; line-height: 1.5; width: fit-content; }
+/* Una imagen por fila: las gráficas traen texto pequeño y a media columna no se leen. */
+.pitch-imagenes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin-top: 0.5rem; }
+.pitch-imagen { margin: 0; display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
+.pitch-imagen figcaption { display: flex; align-items: center; gap: 0.6rem; }
+.pitch-imagen img { width: 100%; height: auto; display: block; border: 1px solid var(--linea); border-radius: var(--r);
+                    background: var(--superficie); }
+.imagen-pendiente { min-height: 10rem; border: 1px dashed var(--linea-fuerte); border-radius: var(--r);
+                    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem;
+                    color: var(--tinta-2); text-align: center; padding: 1rem; overflow-wrap: anywhere; }
+
+.texto ol.pasos { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 960px) { .texto ol.pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .texto ol.pasos { grid-template-columns: 1fr; } }
+.paso { background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r); padding: 1rem;
+        display: flex; flex-direction: column; gap: 0.45rem; }
+.texto .paso h3 { margin-top: 0.15rem; }
+.paso p { color: var(--tinta-2); font-size: 0.9rem; }
+.paso-cabeza { display: flex; align-items: center; justify-content: space-between; }
+.paso-numero { font-size: 0.85rem; font-weight: 600; color: var(--tinta-2); }
+.paso-icono { color: var(--accion); display: inline-flex; }
+.destacado { background: var(--accion-suave); border-left: 3px solid var(--accion); border-radius: var(--r);
+             padding: 0.8rem 1rem; font-weight: 600; font-size: 1.05rem; }
+
+.ejemplo { background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r); padding: 1.1rem 1.25rem;
+           display: flex; flex-direction: column; gap: 0.5rem; }
+.ejemplo p:first-of-type { font-size: 1.05rem; line-height: 1.6; }
+.lista-simple { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.35rem; font-size: 1.05rem; }
+
+.detalle-tecnico { border-top: 1px solid var(--linea); padding-top: 0.75rem; }
+.detalle-tecnico summary { cursor: pointer; color: var(--accion); font-weight: 500; width: fit-content; padding: 0.25rem 0; }
+.detalle-cuerpo { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.75rem; }
