@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { api } from "./api/cliente";
 import type { ClasificacionInfo, Escenario, Zona } from "./api/tipos";
+import { BotonTema } from "./componentes/BotonTema";
 import { Despacho } from "./componentes/Despacho";
 import { Escenarios } from "./componentes/Escenarios";
 import { Info } from "./componentes/Info";
@@ -66,7 +67,10 @@ export default function App() {
               ))}
             </nav>
           )}
-          <a className="enlace-info" href="#info" aria-current={vista === "info" ? "page" : undefined}>Cómo funciona</a>
+          <div className="acciones-barra">
+            <a className="enlace-info" href="#info" aria-current={vista === "info" ? "page" : undefined}>Cómo funciona</a>
+            <BotonTema />
+          </div>
         </div>
         <p className="aviso-fijo barra-interior">{AVISO}</p>
       </header>
