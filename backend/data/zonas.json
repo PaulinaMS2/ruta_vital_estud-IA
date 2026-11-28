@@ -1,0 +1,374 @@
+[
+ {
+  "id_zona": "Z-MED-01-01",
+  "municipio": "Medellín",
+  "comuna": "01 - Popular",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-01-02",
+  "municipio": "Medellín",
+  "comuna": "01 - Popular",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-01-03",
+  "municipio": "Medellín",
+  "comuna": "01 - Popular",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-02-01",
+  "municipio": "Medellín",
+  "comuna": "02 - Santa Cruz",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-02-02",
+  "municipio": "Medellín",
+  "comuna": "02 - Santa Cruz",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-02-03",
+  "municipio": "Medellín",
+  "comuna": "02 - Santa Cruz",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-03-01",
+  "municipio": "Medellín",
+  "comuna": "03 - Manrique",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-03-02",
+  "municipio": "Medellín",
+  "comuna": "03 - Manrique",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-03-03",
+  "municipio": "Medellín",
+  "comuna": "03 - Manrique",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-04-01",
+  "municipio": "Medellín",
+  "comuna": "04 - Aranjuez",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-04-02",
+  "municipio": "Medellín",
+  "comuna": "04 - Aranjuez",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-04-03",
+  "municipio": "Medellín",
+  "comuna": "04 - Aranjuez",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-05-01",
+  "municipio": "Medellín",
+  "comuna": "05 - Castilla",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-05-02",
+  "municipio": "Medellín",
+  "comuna": "05 - Castilla",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-05-03",
+  "municipio": "Medellín",
+  "comuna": "05 - Castilla",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-06-01",
+  "municipio": "Medellín",
+  "comuna": "06 - Doce de Octubre",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-06-02",
+  "municipio": "Medellín",
+  "comuna": "06 - Doce de Octubre",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-06-03",
+  "municipio": "Medellín",
+  "comuna": "06 - Doce de Octubre",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-07-01",
+  "municipio": "Medellín",
+  "comuna": "07 - Robledo",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-07-02",
+  "municipio": "Medellín",
+  "comuna": "07 - Robledo",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-07-03",
+  "municipio": "Medellín",
+  "comuna": "07 - Robledo",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-08-01",
+  "municipio": "Medellín",
+  "comuna": "08 - Villa Hermosa",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-08-02",
+  "municipio": "Medellín",
+  "comuna": "08 - Villa Hermosa",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-08-03",
+  "municipio": "Medellín",
+  "comuna": "08 - Villa Hermosa",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-09-01",
+  "municipio": "Medellín",
+  "comuna": "09 - Buenos Aires",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-09-02",
+  "municipio": "Medellín",
+  "comuna": "09 - Buenos Aires",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-09-03",
+  "municipio": "Medellín",
+  "comuna": "09 - Buenos Aires",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-10-01",
+  "municipio": "Medellín",
+  "comuna": "10 - La Candelaria",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-10-02",
+  "municipio": "Medellín",
+  "comuna": "10 - La Candelaria",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-10-03",
+  "municipio": "Medellín",
+  "comuna": "10 - La Candelaria",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-11-01",
+  "municipio": "Medellín",
+  "comuna": "11 - Laureles-Estadio",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-11-02",
+  "municipio": "Medellín",
+  "comuna": "11 - Laureles-Estadio",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-11-03",
+  "municipio": "Medellín",
+  "comuna": "11 - Laureles-Estadio",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-12-01",
+  "municipio": "Medellín",
+  "comuna": "12 - La América",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-12-02",
+  "municipio": "Medellín",
+  "comuna": "12 - La América",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-12-03",
+  "municipio": "Medellín",
+  "comuna": "12 - La América",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-13-01",
+  "municipio": "Medellín",
+  "comuna": "13 - San Javier",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-13-02",
+  "municipio": "Medellín",
+  "comuna": "13 - San Javier",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-13-03",
+  "municipio": "Medellín",
+  "comuna": "13 - San Javier",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-MED-14-01",
+  "municipio": "Medellín",
+  "comuna": "14 - El Poblado",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-14-02",
+  "municipio": "Medellín",
+  "comuna": "14 - El Poblado",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-14-03",
+  "municipio": "Medellín",
+  "comuna": "14 - El Poblado",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-15-01",
+  "municipio": "Medellín",
+  "comuna": "15 - Guayabal",
+  "demanda_relativa": "BAJA"
+ },
+ {
+  "id_zona": "Z-MED-15-02",
+  "municipio": "Medellín",
+  "comuna": "15 - Guayabal",
+  "demanda_relativa": "BAJA"
+ },
+ {
+  "id_zona": "Z-MED-15-03",
+  "municipio": "Medellín",
+  "comuna": "15 - Guayabal",
+  "demanda_relativa": "BAJA"
+ },
+ {
+  "id_zona": "Z-MED-16-01",
+  "municipio": "Medellín",
+  "comuna": "16 - Belén",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-16-02",
+  "municipio": "Medellín",
+  "comuna": "16 - Belén",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-MED-16-03",
+  "municipio": "Medellín",
+  "comuna": "16 - Belén",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-BEL-01",
+  "municipio": "Bello",
+  "comuna": "Bello",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-BEL-02",
+  "municipio": "Bello",
+  "comuna": "Bello",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-BEL-03",
+  "municipio": "Bello",
+  "comuna": "Bello",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-ENV-01",
+  "municipio": "Envigado",
+  "comuna": "Envigado",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-ENV-02",
+  "municipio": "Envigado",
+  "comuna": "Envigado",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-ENV-03",
+  "municipio": "Envigado",
+  "comuna": "Envigado",
+  "demanda_relativa": "ALTA"
+ },
+ {
+  "id_zona": "Z-ITA-01",
+  "municipio": "Itagüí",
+  "comuna": "Itagüí",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-ITA-02",
+  "municipio": "Itagüí",
+  "comuna": "Itagüí",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-SAB-01",
+  "municipio": "Sabaneta",
+  "comuna": "Sabaneta",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-SAB-02",
+  "municipio": "Sabaneta",
+  "comuna": "Sabaneta",
+  "demanda_relativa": "MEDIA"
+ },
+ {
+  "id_zona": "Z-EST-01",
+  "municipio": "La Estrella",
+  "comuna": "La Estrella",
+  "demanda_relativa": "BAJA"
+ },
+ {
+  "id_zona": "Z-CAL-01",
+  "municipio": "Caldas",
+  "comuna": "Caldas",
+  "demanda_relativa": "BAJA"
+ },
+ {
+  "id_zona": "Z-COP-01",
+  "municipio": "Copacabana",
+  "comuna": "Copacabana",
+  "demanda_relativa": "BAJA"
+ },
+ {
+  "id_zona": "Z-GIR-01",
+  "municipio": "Girardota",
+  "comuna": "Girardota",
+  "demanda_relativa": "BAJA"
+ }
+]

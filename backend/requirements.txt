@@ -1,0 +1,10 @@
+# Dependencias de ejecución (Render). La red se ejecuta en NumPy con los pesos exportados, así que no se
+# necesita TensorFlow: el servicio usa ~150 MB de RAM (límite del plan gratis: 512 MB).
+# xgboost-cpu 3.4.1 es la misma versión con la que se entrenó el modelo p90, sin el soporte de GPU.
+fastapi==0.136.1
+uvicorn==0.54.0
+pydantic==2.14.4
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+xgboost-cpu==3.4.1

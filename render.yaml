@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ruta-vital-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.13
+      # Orígenes permitidos para CORS, separados por comas. Se completa en el panel de Render,
+      # por ejemplo: https://ruta-vital.vercel.app,http://localhost:5173
+      - key: ALLOWED_ORIGINS
+        sync: false
+      # Opcional: para las vistas previas de Vercel, por ejemplo https://ruta-vital-.*\.vercel\.app
+      - key: ALLOWED_ORIGIN_REGEX
+        sync: false

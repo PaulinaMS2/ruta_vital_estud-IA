@@ -1,0 +1,302 @@
+{
+ "dias_historico": 46,
+ "solicitudes_por_hora": [
+  3.957,
+  3.37,
+  2.804,
+  2.391,
+  2.891,
+  4.0,
+  6.978,
+  10.152,
+  12.0,
+  13.674,
+  13.217,
+  13.435,
+  11.043,
+  12.109,
+  10.609,
+  12.457,
+  12.913,
+  12.848,
+  14.957,
+  15.109,
+  12.717,
+  10.043,
+  6.913,
+  5.543
+ ],
+ "clasificacion_inicial": {
+  "03": 0.3625,
+  "07": 0.2688,
+  "06": 0.1848,
+  "02": 0.1297,
+  "01": 0.0542
+ },
+ "zonas": {
+  "Z-MED-02-03": 0.0224,
+  "Z-MED-16-01": 0.0224,
+  "Z-MED-10-03": 0.02221,
+  "Z-MED-04-02": 0.02221,
+  "Z-MED-06-02": 0.02192,
+  "Z-MED-06-01": 0.02192,
+  "Z-ENV-01": 0.02182,
+  "Z-MED-02-01": 0.02134,
+  "Z-BEL-02": 0.02134,
+  "Z-MED-14-01": 0.02115,
+  "Z-MED-06-03": 0.02105,
+  "Z-MED-01-02": 0.02105,
+  "Z-MED-14-02": 0.02096,
+  "Z-BEL-01": 0.02057,
+  "Z-MED-03-03": 0.02048,
+  "Z-MED-16-02": 0.02009,
+  "Z-MED-04-01": 0.02,
+  "Z-MED-03-02": 0.0199,
+  "Z-MED-10-02": 0.0199,
+  "Z-MED-14-03": 0.0199,
+  "Z-ENV-02": 0.0199,
+  "Z-MED-03-01": 0.0198,
+  "Z-MED-02-02": 0.01961,
+  "Z-MED-01-01": 0.01952,
+  "Z-BEL-03": 0.01942,
+  "Z-MED-04-03": 0.01903,
+  "Z-MED-10-01": 0.01884,
+  "Z-MED-16-03": 0.01875,
+  "Z-ENV-03": 0.01865,
+  "Z-MED-01-03": 0.01855,
+  "Z-SAB-02": 0.01634,
+  "Z-MED-12-02": 0.01596,
+  "Z-MED-05-02": 0.01557,
+  "Z-MED-12-03": 0.01509,
+  "Z-MED-08-01": 0.01509,
+  "Z-MED-09-01": 0.015,
+  "Z-MED-08-02": 0.0148,
+  "Z-MED-13-02": 0.01423,
+  "Z-MED-07-03": 0.01404,
+  "Z-MED-05-03": 0.01404,
+  "Z-MED-11-03": 0.01394,
+  "Z-ITA-02": 0.01365,
+  "Z-SAB-01": 0.01346,
+  "Z-MED-08-03": 0.01327,
+  "Z-MED-11-02": 0.01317,
+  "Z-MED-05-01": 0.01307,
+  "Z-MED-13-03": 0.01307,
+  "Z-MED-09-02": 0.01298,
+  "Z-ITA-01": 0.01288,
+  "Z-MED-11-01": 0.0124,
+  "Z-MED-12-01": 0.0124,
+  "Z-MED-13-01": 0.01221,
+  "Z-MED-07-01": 0.01202,
+  "Z-MED-09-03": 0.01192,
+  "Z-MED-07-02": 0.01019,
+  "Z-MED-15-02": 0.00817,
+  "Z-EST-01": 0.00731,
+  "Z-COP-01": 0.00654,
+  "Z-GIR-01": 0.00615,
+  "Z-CAL-01": 0.00586,
+  "Z-MED-15-03": 0.00558,
+  "Z-MED-15-01": 0.0049
+ },
+ "motivos": {
+  "01": [
+   {
+    "motivo": "Alergia",
+    "discriminador": "Compromiso de vía aérea",
+    "peso": 98
+   },
+   {
+    "motivo": "Déficit neurológico",
+    "discriminador": "Déficit neurológico agudo con alteración de conciencia",
+    "peso": 91
+   },
+   {
+    "motivo": "Dolor torácico",
+    "discriminador": "Shock",
+    "peso": 88
+   },
+   {
+    "motivo": "Paro / colapso",
+    "discriminador": "Sin pulso",
+    "peso": 79
+   },
+   {
+    "motivo": "Adulto con alteración de conciencia",
+    "discriminador": "Paciente que no responde",
+    "peso": 79
+   },
+   {
+    "motivo": "Hemorragia",
+    "discriminador": "Hemorragia exanguinante",
+    "peso": 66
+   },
+   {
+    "motivo": "Disnea en adulto",
+    "discriminador": "Respiración inadecuada",
+    "peso": 63
+   }
+  ],
+  "02": [
+   {
+    "motivo": "Desmayo / colapso",
+    "discriminador": "Alteración de conciencia transitoria",
+    "peso": 180
+   },
+   {
+    "motivo": "Intoxicación",
+    "discriminador": "Ingesta de alto riesgo",
+    "peso": 180
+   },
+   {
+    "motivo": "Cefalea",
+    "discriminador": "Inicio súbito y dolor intenso",
+    "peso": 176
+   },
+   {
+    "motivo": "Asma / disnea",
+    "discriminador": "Saturación baja",
+    "peso": 174
+   },
+   {
+    "motivo": "Convulsiones",
+    "discriminador": "Convulsión activa o reciente",
+    "peso": 173
+   },
+   {
+    "motivo": "Diabetes",
+    "discriminador": "Hipoglicemia",
+    "peso": 163
+   },
+   {
+    "motivo": "Dolor torácico",
+    "discriminador": "Dolor precordial o cardiaco",
+    "peso": 156
+   },
+   {
+    "motivo": "Disnea en adulto",
+    "discriminador": "Dificultad respiratoria marcada",
+    "peso": 147
+   }
+  ],
+  "03": [
+   {
+    "motivo": "Síntomas respiratorios",
+    "discriminador": "Tos y congestión sin dificultad respiratoria",
+    "peso": 992
+   },
+   {
+    "motivo": "Diarrea y vómitos",
+    "discriminador": "Vómito o diarrea sin deshidratación",
+    "peso": 396
+   },
+   {
+    "motivo": "Erupciones cutáneas",
+    "discriminador": "Prurito",
+    "peso": 357
+   },
+   {
+    "motivo": "Problemas en extremidades",
+    "discriminador": "Dolor leve tras torcedura",
+    "peso": 352
+   },
+   {
+    "motivo": "Diarrea y vómitos",
+    "discriminador": "Náuseas",
+    "peso": 349
+   },
+   {
+    "motivo": "Problemas urinarios",
+    "discriminador": "Disuria",
+    "peso": 346
+   },
+   {
+    "motivo": "Dolor de espalda",
+    "discriminador": "Dolor leve a moderado reciente",
+    "peso": 339
+   },
+   {
+    "motivo": "Adulto con mal estado general",
+    "discriminador": "Fiebre",
+    "peso": 324
+   },
+   {
+    "motivo": "Cefalea",
+    "discriminador": "Dolor leve a moderado",
+    "peso": 316
+   }
+  ],
+  "06": [
+   {
+    "motivo": "Erupciones cutáneas",
+    "discriminador": "Problema reciente leve",
+    "peso": 349
+   },
+   {
+    "motivo": "Adulto con mal estado general",
+    "discriminador": "Sin discriminadores de mayor nivel",
+    "peso": 337
+   },
+   {
+    "motivo": "Dolor abdominal en adulto",
+    "discriminador": "Malestar leve de larga evolución",
+    "peso": 318
+   },
+   {
+    "motivo": "Solicitud administrativa",
+    "discriminador": "Renovación de fórmula",
+    "peso": 312
+   },
+   {
+    "motivo": "Problemas oculares",
+    "discriminador": "Ojo rojo sin dolor ni pérdida visual",
+    "peso": 305
+   },
+   {
+    "motivo": "Síntomas respiratorios",
+    "discriminador": "Síntomas leves de resfriado",
+    "peso": 301
+   }
+  ],
+  "07": [
+   {
+    "motivo": "Disnea en adulto",
+    "discriminador": "Fiebre con dificultad respiratoria leve",
+    "peso": 781
+   },
+   {
+    "motivo": "Caídas",
+    "discriminador": "Deformidad o dolor moderado en extremidad",
+    "peso": 303
+   },
+   {
+    "motivo": "Trauma craneal",
+    "discriminador": "Pérdida de conciencia breve recuperada",
+    "peso": 301
+   },
+   {
+    "motivo": "Dolor abdominal en adulto",
+    "discriminador": "Dolor moderado",
+    "peso": 297
+   },
+   {
+    "motivo": "Hipertensión",
+    "discriminador": "Cifras elevadas con síntomas leves",
+    "peso": 290
+   },
+   {
+    "motivo": "Diarrea y vómitos",
+    "discriminador": "Signos de deshidratación",
+    "peso": 277
+   },
+   {
+    "motivo": "Problema de salud mental",
+    "discriminador": "Angustia marcada",
+    "peso": 274
+   },
+   {
+    "motivo": "Heridas",
+    "discriminador": "Sangrado no controlable con presión leve",
+    "peso": 273
+   }
+  ]
+ }
+}

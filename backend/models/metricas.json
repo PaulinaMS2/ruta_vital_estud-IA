@@ -1,0 +1,133 @@
+{
+ "conjunto_prueba": {
+  "desde": "2026-04-22",
+  "hasta": "2026-04-30",
+  "viajes": 2072,
+  "entrenamiento": 5404,
+  "validacion": 2346
+ },
+ "red": {
+  "mae": 2.576865426929454,
+  "p90_error": 5.447764739990235,
+  "r2": 0.9365667148597938,
+  "mae_01_02": 1.9895306596164235,
+  "mae_otras": 2.7454049688540634,
+  "sesgo": -0.33937119905245966,
+  "pct_error_menor_2": 57.0945945945946,
+  "pct_error_menor_3": 71.76640926640927,
+  "pct_error_menor_5": 87.7895752895753,
+  "por_clasificacion": [
+   {
+    "clasificacion": "01",
+    "viajes": 143,
+    "mae": 2.036131862160209,
+    "llegada_real_promedio": 15.837062937062935
+   },
+   {
+    "clasificacion": "02",
+    "viajes": 319,
+    "mae": 1.9686404653726575,
+    "llegada_real_promedio": 16.343469174503657
+   },
+   {
+    "clasificacion": "07",
+    "viajes": 551,
+    "mae": 2.84522481157934,
+    "llegada_real_promedio": 25.237326073805203
+   },
+   {
+    "clasificacion": "03",
+    "viajes": 795,
+    "mae": 2.6720226643320397,
+    "llegada_real_promedio": 24.020524109014673
+   },
+   {
+    "clasificacion": "06",
+    "viajes": 264,
+    "mae": 2.758049661101717,
+    "llegada_real_promedio": 22.034406565656568
+   }
+  ]
+ },
+ "pesimista": {
+  "ajuste_min": 1.2995703061421722,
+  "cobertura_sin_ajuste": 83.68725868725869,
+  "cobertura": 90.58880308880309,
+  "cobertura_01_02": 94.37229437229438,
+  "margen_promedio_min": 4.3319549560546875
+ },
+ "comparacion_modelos": [
+  {
+   "modelo": "Regresión lineal",
+   "mae": 2.5692404416456585,
+   "p90_error": 5.506994557856173,
+   "r2": 0.9387007080879162,
+   "mae_01_02": 2.089149188299275,
+   "mae_otras": 2.707005757823316
+  },
+  {
+   "modelo": "Red neuronal",
+   "mae": 2.5768654131214284,
+   "p90_error": 5.447766075134278,
+   "r2": 0.9365667165586021,
+   "mae_01_02": 1.9895306544558482,
+   "mae_otras": 2.745404952564595
+  },
+  {
+   "modelo": "Random Forest",
+   "mae": 2.6113909537576734,
+   "p90_error": 5.746256638728882,
+   "r2": 0.9304558953545418,
+   "mae_01_02": 2.0016308897833657,
+   "mae_otras": 2.7863655808111707
+  },
+  {
+   "modelo": "XGBoost",
+   "mae": 2.732786593872915,
+   "p90_error": 5.983633575439451,
+   "r2": 0.9151743449108233,
+   "mae_01_02": 2.1328111314842366,
+   "mae_otras": 2.9049534656887963
+  },
+  {
+   "modelo": "Fórmula del Readme",
+   "mae": 3.911620535029584,
+   "p90_error": 9.564390574882804,
+   "r2": 0.8477812350001603,
+   "mae_01_02": 8.304335223334114,
+   "mae_otras": 2.6511024070813276
+  }
+ ],
+ "sobreajuste": [
+  {
+   "modelo": "Fórmula del Readme",
+   "entrenamiento": 3.3316441903750147,
+   "validacion": 3.953772193941781,
+   "prueba": 3.911620535029584
+  },
+  {
+   "modelo": "Regresión lineal",
+   "entrenamiento": 2.0990750353544945,
+   "validacion": 2.7589324484939506,
+   "prueba": 2.5692404416456585
+  },
+  {
+   "modelo": "Red neuronal",
+   "entrenamiento": 2.0404129519628476,
+   "validacion": 2.749643682315628,
+   "prueba": 2.5768654131214284
+  },
+  {
+   "modelo": "Random Forest",
+   "entrenamiento": 1.5912278663835815,
+   "validacion": 2.816041979837194,
+   "prueba": 2.6113909537576734
+  },
+  {
+   "modelo": "XGBoost",
+   "entrenamiento": 1.783542175914163,
+   "validacion": 2.913253848476144,
+   "prueba": 2.732786593872915
+  }
+ ]
+}

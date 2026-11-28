@@ -1,0 +1,11 @@
+# Solo para correr scripts/convertir_modelos.py y scripts/verificar_conversion.py una vez, en local.
+# keras y xgboost deben ser las versiones con las que se guardaron los modelos (ver models/preparacion.json).
+tensorflow==2.21.0
+keras==3.13.2
+xgboost==3.4.1
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.1
+openpyxl==3.1.5
+h5py==3.14.0

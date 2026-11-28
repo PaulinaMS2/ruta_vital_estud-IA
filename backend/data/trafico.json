@@ -1,0 +1,362 @@
+[
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 0,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 1,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 2,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 3,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 4,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 5,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 6,
+  "factor": 1.45
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 7,
+  "factor": 1.65
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 8,
+  "factor": 1.5
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 9,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 10,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 11,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 12,
+  "factor": 1.4
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 13,
+  "factor": 1.35
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 14,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 15,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 16,
+  "factor": 1.45
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 17,
+  "factor": 1.65
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 18,
+  "factor": 1.6
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 19,
+  "factor": 1.4
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 20,
+  "factor": 1.2
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 21,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 22,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "LUNES_A_VIERNES",
+  "hora": 23,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 0,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 1,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 2,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 3,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 4,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 5,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 6,
+  "factor": 1.05
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 7,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 8,
+  "factor": 1.2
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 9,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 10,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 11,
+  "factor": 1.35
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 12,
+  "factor": 1.35
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 13,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 14,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 15,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 16,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 17,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 18,
+  "factor": 1.3
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 19,
+  "factor": 1.25
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 20,
+  "factor": 1.2
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 21,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 22,
+  "factor": 1.05
+ },
+ {
+  "tipo_dia": "SABADO",
+  "hora": 23,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 0,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 1,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 2,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 3,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 4,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 5,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 6,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 7,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 8,
+  "factor": 1.05
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 9,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 10,
+  "factor": 1.15
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 11,
+  "factor": 1.15
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 12,
+  "factor": 1.15
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 13,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 14,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 15,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 16,
+  "factor": 1.15
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 17,
+  "factor": 1.2
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 18,
+  "factor": 1.15
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 19,
+  "factor": 1.1
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 20,
+  "factor": 1.05
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 21,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 22,
+  "factor": 1.0
+ },
+ {
+  "tipo_dia": "DOMINGO_FESTIVO",
+  "hora": 23,
+  "factor": 1.0
+ }
+]

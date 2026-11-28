@@ -1,0 +1,4502 @@
+{
+ "escenarios": [
+  {
+   "id_escenario": "ESC-01",
+   "nombre": "Operación normal",
+   "descripcion": "Martes en la mañana con demanda media. La mayoría de la flota está disponible en sus bases.",
+   "fecha_hora_inicio": "2026-03-17 10:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 60
+  },
+  {
+   "id_escenario": "ESC-02",
+   "nombre": "Hora pico de la tarde",
+   "descripcion": "Jueves 6:00 p. m.: tráfico alto (factor 1,65) y varias móviles ocupadas. Llegan 10 solicitudes en una hora.",
+   "fecha_hora_inicio": "2026-03-19 18:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 60
+  },
+  {
+   "id_escenario": "ESC-03",
+   "nombre": "Tres emergencias simultáneas",
+   "descripcion": "Miércoles 2:00 p. m.: entran tres 01 (rojo) en menos de 5 minutos en zonas distintas. Una TAM está en traslado.",
+   "fecha_hora_inicio": "2026-03-25 14:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 45
+  },
+  {
+   "id_escenario": "ESC-04",
+   "nombre": "Sin ambulancia disponible",
+   "descripcion": "Sábado 9:00 p. m.: todas las ambulancias (TAM y TAB) están ocupadas. Entra un 01 en Manrique.",
+   "fecha_hora_inicio": "2026-03-28 21:00",
+   "tipo_dia": "SABADO",
+   "duracion_min": 60
+  },
+  {
+   "id_escenario": "ESC-05",
+   "nombre": "Ambulancia lejos, VMD cerca",
+   "descripcion": "Lunes 3:00 p. m.: urgencia 02 en Girardota. La TAB de Bello está ocupada y las demás ambulancias están a más de 35 minutos.",
+   "fecha_hora_inicio": "2026-04-06 15:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 50
+  },
+  {
+   "id_escenario": "ESC-06",
+   "nombre": "Reclasificación al alza en sitio",
+   "descripcion": "Una VMD atiende una consulta (03) en Laureles y en sitio encuentra dolor torácico con signos de shock: se reclasifica a 01.",
+   "fecha_hora_inicio": "2026-04-09 11:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 75
+  },
+  {
+   "id_escenario": "ESC-07",
+   "nombre": "Reclasificación telefónica en espera",
+   "descripcion": "Un 07 lleva 25 minutos en cola y la familia vuelve a llamar: el paciente empeora y el paramédico lo reclasifica a 02.",
+   "fecha_hora_inicio": "2026-04-13 19:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 70
+  },
+  {
+   "id_escenario": "ESC-08",
+   "nombre": "Reclasificación a la baja",
+   "descripcion": "Una TAM va a un 02 en El Poblado; en sitio el caso es menor (07) y no requiere traslado. Mientras tanto entra un 01.",
+   "fecha_hora_inicio": "2026-04-15 08:30",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 60
+  },
+  {
+   "id_escenario": "ESC-09",
+   "nombre": "Pico respiratorio",
+   "descripcion": "Lunes en plena temporada respiratoria: 16 solicitudes en 2 horas, la mayoría 07 y 03 por síntomas respiratorios.",
+   "fecha_hora_inicio": "2026-04-20 09:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 120
+  },
+  {
+   "id_escenario": "ESC-10",
+   "nombre": "Flota reducida en la madrugada",
+   "descripcion": "Domingo 2:00 a. m.: dos ambulancias fuera de servicio por mantenimiento. Entran solicitudes en municipios periféricos (Caldas, Copacabana).",
+   "fecha_hora_inicio": "2026-04-26 02:00",
+   "tipo_dia": "DOMINGO_FESTIVO",
+   "duracion_min": 90
+  },
+  {
+   "id_escenario": "ESC-11",
+   "nombre": "Accidente con varios pacientes",
+   "descripcion": "Viernes 5:30 p. m.: accidente de tránsito en Guayabal. Entran tres solicitudes del mismo lugar (01, 02 y 07).",
+   "fecha_hora_inicio": "2026-04-17 17:30",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 60
+  },
+  {
+   "id_escenario": "ESC-12",
+   "nombre": "Reasignación en ruta",
+   "descripcion": "Una VMD va en camino a una consulta (03) y entra una urgencia (02) muy cerca de ella, con las ambulancias de la zona ocupadas.",
+   "fecha_hora_inicio": "2026-04-22 13:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 60
+  },
+  {
+   "id_escenario": "ESC-13",
+   "nombre": "Retención de camillas",
+   "descripcion": "Mediodía: cuatro ambulancias llevan más de 60 minutos esperando entregar pacientes en urgencias. Entran dos 02.",
+   "fecha_hora_inicio": "2026-04-28 12:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 90
+  },
+  {
+   "id_escenario": "ESC-14",
+   "nombre": "Cancelación en ruta",
+   "descripcion": "El usuario cancela un 07 cuando la VMD va en camino; la móvil queda libre en ruta y se reasigna a un servicio pendiente.",
+   "fecha_hora_inicio": "2026-04-30 16:00",
+   "tipo_dia": "LUNES_A_VIERNES",
+   "duracion_min": 45
+  }
+ ],
+ "estado_inicial_moviles": [
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-09-01",
+   "min_para_liberarse": 15.0,
+   "nota": "Consulta en curso"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-03",
+   "min_para_liberarse": 25.0,
+   "nota": "Atendiendo servicio previo"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-10-01",
+   "min_para_liberarse": 30.0,
+   "nota": "Entregando paciente en Clínica Ficticia Central"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-08-01",
+   "min_para_liberarse": 20.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-03",
+   "min_para_liberarse": 10.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-03",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "RETORNANDO",
+   "id_zona_actual": "Z-MED-05-01",
+   "min_para_liberarse": 0.0,
+   "nota": "Disponible, regresando a base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-ENV-02",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-SAB-01",
+   "min_para_liberarse": 25.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-14-02",
+   "min_para_liberarse": 40.0,
+   "nota": "Paciente en Clínica Ficticia El Poblado"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-02-01",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-01",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-09-02",
+   "min_para_liberarse": 40.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-14-02",
+   "min_para_liberarse": 50.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-14-03",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-11-01",
+   "min_para_liberarse": 55.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-05-01",
+   "min_para_liberarse": 22.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-02-02",
+   "min_para_liberarse": 28.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 38.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 45.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-ENV-03",
+   "min_para_liberarse": 33.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 41.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-07-03",
+   "min_para_liberarse": 26.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-BEL-02",
+   "min_para_liberarse": 20.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "RETORNANDO",
+   "id_zona_actual": "Z-COP-01",
+   "min_para_liberarse": 0.0,
+   "nota": "Disponible, regresando de un servicio en Copacabana"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-03",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-01",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-08-03",
+   "min_para_liberarse": 40.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-09-01",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 45.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-03",
+   "min_para_liberarse": 38.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-11-01",
+   "min_para_liberarse": 28.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-04-03",
+   "min_para_liberarse": 50.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-02-01",
+   "min_para_liberarse": 42.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-ENV-03",
+   "min_para_liberarse": 45.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-07-03",
+   "min_para_liberarse": 50.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 40.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-14-02",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 20.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 25.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 15.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": null,
+   "nota": "Mantenimiento correctivo"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": null,
+   "nota": "Mantenimiento correctivo"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 20.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-10-03",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-10-01",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-04-02",
+   "min_para_liberarse": 40.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-10-01",
+   "min_para_liberarse": 45.0,
+   "nota": "Esperando entrega (retención de camilla)"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-14-02",
+   "min_para_liberarse": 60.0,
+   "nota": "Esperando entrega (retención de camilla)"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-MED-14-02",
+   "min_para_liberarse": 30.0,
+   "nota": "Esperando entrega (retención de camilla)"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-03-01",
+   "min_para_liberarse": 25.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "EN_TRASLADO",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 50.0,
+   "nota": "Esperando entrega (retención de camilla)"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-10-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-008",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-01",
+   "min_para_liberarse": 30.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "estado": "EN_ATENCION",
+   "id_zona_actual": "Z-MED-14-02",
+   "min_para_liberarse": 35.0,
+   "nota": null
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-012",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-MED-11-02",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-04-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-BEL-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ENV-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-024",
+   "tipo_movil": "VMD",
+   "estado": "FUERA_SERVICIO",
+   "id_zona_actual": "Z-ITA-01",
+   "min_para_liberarse": null,
+   "nota": "En mantenimiento durante todo el periodo"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "estado": "DISPONIBLE",
+   "id_zona_actual": "Z-MED-07-01",
+   "min_para_liberarse": 0.0,
+   "nota": "En base"
+  }
+ ],
+ "solicitudes": [
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S01",
+   "minuto_llegada": 2,
+   "id_zona": "Z-MED-11-03",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Adulto con mal estado general"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S02",
+   "minuto_llegada": 8,
+   "id_zona": "Z-MED-16-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Dolor abdominal en adulto"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S03",
+   "minuto_llegada": 15,
+   "id_zona": "Z-MED-03-01",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Convulsiones"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S04",
+   "minuto_llegada": 27,
+   "id_zona": "Z-ENV-02",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Dolor de espalda"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S05",
+   "minuto_llegada": 40,
+   "id_zona": "Z-MED-05-02",
+   "clasificacion_inicial": "06",
+   "motivo_consulta": "Problemas oculares"
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S06",
+   "minuto_llegada": 52,
+   "id_zona": "Z-ITA-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Caídas"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-06-02",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Asma / disnea"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S02",
+   "minuto_llegada": 4,
+   "id_zona": "Z-MED-16-01",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S03",
+   "minuto_llegada": 9,
+   "id_zona": "Z-MED-14-02",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Adulto con mal estado general"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S04",
+   "minuto_llegada": 12,
+   "id_zona": "Z-MED-01-02",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Dolor torácico"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S05",
+   "minuto_llegada": 18,
+   "id_zona": "Z-SAB-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Hipertensión"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S06",
+   "minuto_llegada": 25,
+   "id_zona": "Z-MED-12-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S07",
+   "minuto_llegada": 31,
+   "id_zona": "Z-BEL-02",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Diabetes"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S08",
+   "minuto_llegada": 38,
+   "id_zona": "Z-MED-10-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Cefalea"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S09",
+   "minuto_llegada": 46,
+   "id_zona": "Z-MED-13-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Heridas"
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S10",
+   "minuto_llegada": 55,
+   "id_zona": "Z-ENV-03",
+   "clasificacion_inicial": "06",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-01-01",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Dolor torácico"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S02",
+   "minuto_llegada": 2,
+   "id_zona": "Z-MED-16-03",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S03",
+   "minuto_llegada": 4,
+   "id_zona": "Z-BEL-03",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Adulto con alteración de conciencia"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_solicitud": "ESC-04-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-03-02",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Dolor torácico"
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_solicitud": "ESC-04-S02",
+   "minuto_llegada": 12,
+   "id_zona": "Z-MED-10-03",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Diarrea y vómitos"
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_solicitud": "ESC-05-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-GIR-01",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Desmayo / colapso"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_solicitud": "ESC-06-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-11-03",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Cefalea"
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_solicitud": "ESC-06-S02",
+   "minuto_llegada": 20,
+   "id_zona": "Z-MED-12-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Dolor abdominal en adulto"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_solicitud": "ESC-07-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-09-03",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_solicitud": "ESC-07-S02",
+   "minuto_llegada": 6,
+   "id_zona": "Z-MED-10-02",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Problemas urinarios"
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_solicitud": "ESC-07-S03",
+   "minuto_llegada": 15,
+   "id_zona": "Z-MED-15-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Erupciones cutáneas"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_solicitud": "ESC-08-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-14-03",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Dolor torácico"
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_solicitud": "ESC-08-S02",
+   "minuto_llegada": 29,
+   "id_zona": "Z-MED-14-02",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Paro / colapso"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-06-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S02",
+   "minuto_llegada": 5,
+   "id_zona": "Z-MED-16-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S03",
+   "minuto_llegada": 9,
+   "id_zona": "Z-MED-01-03",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S04",
+   "minuto_llegada": 14,
+   "id_zona": "Z-BEL-01",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S05",
+   "minuto_llegada": 18,
+   "id_zona": "Z-MED-11-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S06",
+   "minuto_llegada": 22,
+   "id_zona": "Z-MED-03-03",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S07",
+   "minuto_llegada": 30,
+   "id_zona": "Z-ENV-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S08",
+   "minuto_llegada": 37,
+   "id_zona": "Z-MED-13-01",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S09",
+   "minuto_llegada": 45,
+   "id_zona": "Z-MED-04-02",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Adulto con mal estado general"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S10",
+   "minuto_llegada": 51,
+   "id_zona": "Z-ITA-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S11",
+   "minuto_llegada": 58,
+   "id_zona": "Z-MED-14-01",
+   "clasificacion_inicial": "06",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S12",
+   "minuto_llegada": 66,
+   "id_zona": "Z-MED-07-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S13",
+   "minuto_llegada": 75,
+   "id_zona": "Z-MED-10-03",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S14",
+   "minuto_llegada": 84,
+   "id_zona": "Z-MED-02-03",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S15",
+   "minuto_llegada": 95,
+   "id_zona": "Z-SAB-01",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Disnea en adulto"
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S16",
+   "minuto_llegada": 108,
+   "id_zona": "Z-MED-12-03",
+   "clasificacion_inicial": "06",
+   "motivo_consulta": "Síntomas respiratorios"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-CAL-01",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Intoxicación"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S02",
+   "minuto_llegada": 10,
+   "id_zona": "Z-COP-01",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Caídas"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S03",
+   "minuto_llegada": 35,
+   "id_zona": "Z-MED-06-03",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Adulto con alteración de conciencia"
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S04",
+   "minuto_llegada": 60,
+   "id_zona": "Z-EST-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Adulto con mal estado general"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_solicitud": "ESC-11-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-15-02",
+   "clasificacion_inicial": "01",
+   "motivo_consulta": "Hemorragia"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_solicitud": "ESC-11-S02",
+   "minuto_llegada": 1,
+   "id_zona": "Z-MED-15-02",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Cefalea"
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_solicitud": "ESC-11-S03",
+   "minuto_llegada": 2,
+   "id_zona": "Z-MED-15-02",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Caídas"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_solicitud": "ESC-12-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-08-02",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Problemas en extremidades"
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_solicitud": "ESC-12-S02",
+   "minuto_llegada": 6,
+   "id_zona": "Z-MED-08-01",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Dolor torácico"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_solicitud": "ESC-13-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-14-03",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Dolor torácico"
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_solicitud": "ESC-13-S02",
+   "minuto_llegada": 10,
+   "id_zona": "Z-ENV-03",
+   "clasificacion_inicial": "02",
+   "motivo_consulta": "Desmayo / colapso"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_solicitud": "ESC-14-S01",
+   "minuto_llegada": 0,
+   "id_zona": "Z-MED-16-03",
+   "clasificacion_inicial": "07",
+   "motivo_consulta": "Dolor abdominal en adulto"
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_solicitud": "ESC-14-S02",
+   "minuto_llegada": 5,
+   "id_zona": "Z-MED-15-01",
+   "clasificacion_inicial": "03",
+   "motivo_consulta": "Problemas urinarios"
+  }
+ ],
+ "decision_despachador": [
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S01",
+   "minuto_asignacion": 2,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S02",
+   "minuto_asignacion": 9,
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Había otra opción similar en Laureles (MOV-011 ya ocupada); correcta."
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S03",
+   "minuto_asignacion": 15,
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S04",
+   "minuto_asignacion": 28,
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S05",
+   "minuto_asignacion": 55,
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta: se priorizó lo urgente."
+  },
+  {
+   "id_escenario": "ESC-01",
+   "id_solicitud": "ESC-01-S06",
+   "minuto_asignacion": 52,
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ITA-01",
+   "comentario_coordinador": "Discutible: no había VMD en Itagüí (MOV-024 en mantenimiento). Alternativa: VMD de Envigado y dejar la TAB libre."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-07-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S02",
+   "minuto_asignacion": 5,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S03",
+   "minuto_asignacion": 10,
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-14-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S04",
+   "minuto_asignacion": 12,
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S05",
+   "minuto_asignacion": 19,
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S06",
+   "minuto_asignacion": 26,
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-03",
+   "comentario_coordinador": "Discutible: MOV-026 (base Robledo) estaba más cerca de La América."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S07",
+   "minuto_asignacion": 31,
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-BEL-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S08",
+   "minuto_asignacion": 39,
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S09",
+   "minuto_asignacion": 47,
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-07-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-02",
+   "id_solicitud": "ESC-02-S10",
+   "minuto_asignacion": 58,
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Discutible: MOV-022 ya estaba libre en Sabaneta, mucho más cerca de Envigado en hora pico."
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S02",
+   "minuto_asignacion": 2,
+   "id_movil": "MOV-001",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta, aunque MOV-019 (Envigado) llegaba en tiempo similar."
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S03",
+   "minuto_asignacion": 4,
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-BEL-01",
+   "comentario_coordinador": "Correcta: una TAB cercana es mejor que una TAM a más de 30 minutos."
+  },
+  {
+   "id_escenario": "ESC-03",
+   "id_solicitud": "ESC-03-S03",
+   "minuto_asignacion": 5,
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "rol": "APOYO_MEDICO",
+   "zona_origen_movil": "Z-BEL-01",
+   "comentario_coordinador": "Buena práctica para un rojo atendido por TAB."
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_solicitud": "ESC-04-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "rol": "PRIMER_RESPONDIENTE_ESTABILIZACION",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_solicitud": "ESC-04-S01",
+   "minuto_asignacion": 22,
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-05-01",
+   "comentario_coordinador": "Correcta. Pudo preasignarse desde el minuto 1 para ganar tiempo."
+  },
+  {
+   "id_escenario": "ESC-04",
+   "id_solicitud": "ESC-04-S02",
+   "minuto_asignacion": 13,
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_solicitud": "ESC-05-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "rol": "PRIMER_RESPONDIENTE_ESTABILIZACION",
+   "zona_origen_movil": "Z-COP-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-05",
+   "id_solicitud": "ESC-05-S01",
+   "minuto_asignacion": 20,
+   "id_movil": "MOV-017",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-BEL-02",
+   "comentario_coordinador": "Correcta. Alternativa: MOV-014 desde el minuto 1 (llegaba antes que esperar a MOV-017)."
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_solicitud": "ESC-06-S01",
+   "minuto_asignacion": 3,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_solicitud": "ESC-06-S01",
+   "minuto_asignacion": 33,
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "rol": "TRASLADO",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta. La VMD acompaña hasta la llegada de la TAB."
+  },
+  {
+   "id_escenario": "ESC-06",
+   "id_solicitud": "ESC-06-S02",
+   "minuto_asignacion": 21,
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-07-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_solicitud": "ESC-07-S01",
+   "minuto_asignacion": 26,
+   "id_movil": "MOV-002",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta tras reclasificar. Pero el 07 esperó 25 min: se pudo enviar MOV-022 (Envigado) desde el minuto 1."
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_solicitud": "ESC-07-S02",
+   "minuto_asignacion": 29,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-11-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-07",
+   "id_solicitud": "ESC-07-S03",
+   "minuto_asignacion": 31,
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-09-01",
+   "comentario_coordinador": "Discutible: MOV-022 (Envigado) seguía libre y más cerca de Guayabal."
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_solicitud": "ESC-08-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-14-01",
+   "comentario_coordinador": "Discutible: una TAB habría bastado para un 02; la TAM quedó comprometida."
+  },
+  {
+   "id_escenario": "ESC-08",
+   "id_solicitud": "ESC-08-S02",
+   "minuto_asignacion": 29,
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-14-03",
+   "comentario_coordinador": "Correcta: aprovechó la posición actual de la TAM."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S02",
+   "minuto_asignacion": 6,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S03",
+   "minuto_asignacion": 26,
+   "id_movil": "MOV-015",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S04",
+   "minuto_asignacion": 15,
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-BEL-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S05",
+   "minuto_asignacion": 22,
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S06",
+   "minuto_asignacion": 22,
+   "id_movil": "MOV-014",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S07",
+   "minuto_asignacion": 31,
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S08",
+   "minuto_asignacion": 38,
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S09",
+   "minuto_asignacion": 46,
+   "id_movil": "MOV-026",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-07-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S10",
+   "minuto_asignacion": 52,
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S12",
+   "minuto_asignacion": 67,
+   "id_movil": "MOV-003",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S13",
+   "minuto_asignacion": 80,
+   "id_movil": "MOV-009",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-14-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S14",
+   "minuto_asignacion": 90,
+   "id_movil": "MOV-016",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-06-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S15",
+   "minuto_asignacion": 96,
+   "id_movil": "MOV-020",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Discutible: MOV-008 estaba libre en El Poblado; se comprometió la TAB del sur."
+  },
+  {
+   "id_escenario": "ESC-09",
+   "id_solicitud": "ESC-09-S16",
+   "minuto_asignacion": 110,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-16-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-ITA-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S02",
+   "minuto_asignacion": 11,
+   "id_movil": "MOV-018",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-BEL-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S03",
+   "minuto_asignacion": 35,
+   "id_movil": "MOV-025",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-07-01",
+   "comentario_coordinador": "Correcta. Se sugiere apoyo con VMD."
+  },
+  {
+   "id_escenario": "ESC-10",
+   "id_solicitud": "ESC-10-S04",
+   "minuto_asignacion": 61,
+   "id_movil": "MOV-022",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_solicitud": "ESC-11-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-006",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-14-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_solicitud": "ESC-11-S02",
+   "minuto_asignacion": 2,
+   "id_movil": "MOV-010",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-11",
+   "id_solicitud": "ESC-11-S03",
+   "minuto_asignacion": 3,
+   "id_movil": "MOV-023",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-ITA-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_solicitud": "ESC-12-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_solicitud": "ESC-12-S02",
+   "minuto_asignacion": 7,
+   "id_movil": "MOV-004",
+   "tipo_movil": "VMD",
+   "rol": "PRIMER_RESPONDIENTE_ESTABILIZACION",
+   "zona_origen_movil": "Z-MED-08-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_solicitud": "ESC-12-S02",
+   "minuto_asignacion": 7,
+   "id_movil": "MOV-013",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-04-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-12",
+   "id_solicitud": "ESC-12-S01",
+   "minuto_asignacion": 8,
+   "id_movil": "MOV-005",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-10-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_solicitud": "ESC-13-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-019",
+   "tipo_movil": "TAM",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_solicitud": "ESC-13-S02",
+   "minuto_asignacion": 11,
+   "id_movil": "MOV-021",
+   "tipo_movil": "VMD",
+   "rol": "PRIMER_RESPONDIENTE_ESTABILIZACION",
+   "zona_origen_movil": "Z-ENV-01",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-13",
+   "id_solicitud": "ESC-13-S02",
+   "minuto_asignacion": 30,
+   "id_movil": "MOV-007",
+   "tipo_movil": "TAB",
+   "rol": "ATENCION_Y_TRASLADO",
+   "zona_origen_movil": "Z-MED-14-02",
+   "comentario_coordinador": "Correcta. Alternativa: MOV-023 (Itagüí) desde el minuto 11."
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_solicitud": "ESC-14-S01",
+   "minuto_asignacion": 1,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-11-02",
+   "comentario_coordinador": "Correcta."
+  },
+  {
+   "id_escenario": "ESC-14",
+   "id_solicitud": "ESC-14-S02",
+   "minuto_asignacion": 10,
+   "id_movil": "MOV-011",
+   "tipo_movil": "VMD",
+   "rol": "ATENCION",
+   "zona_origen_movil": "Z-MED-16-03",
+   "comentario_coordinador": "Correcta."
+  }
+ ]
+}

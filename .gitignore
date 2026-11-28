@@ -1,0 +1,32 @@
+# Secretos y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+.vercel/
+
+# Datos crudos y modelos originales del reto (el backend usa solo backend/data y backend/models)
+datos/
+*.zip
+*.keras
+*.joblib
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
